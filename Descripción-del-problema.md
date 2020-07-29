@@ -1,0 +1,3 @@
+Pregunta Generadora: ¿Qué es cloud computing y cual es su futuro en la industria digital?
+
+Nuevas tendencias en el mercado digital muestran la gran demanda y utilización en productos y servicios cloud. Empresas migran sus bases de datos a compañías como Azure y AWS. Netflix por ejemplo utiliza AWS para realizar su streaming y consultas a sus bases de datos. Lo que causa la necesidad para cualquier programador a adatarse a estas nuevas demandas que el mundo laboral necesita. Así como su utilización de distintos servicios útiles para navegar grandes cantidades de información. Conocer los mecanismos y sus usos habilitados para el publico como el Iaas, Paas y Saas es de gran importancia para poder llegar a ser un profesional capaz, útil y competitivo en el mercado.
